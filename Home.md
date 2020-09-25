@@ -8,5 +8,5 @@ This wiki is the main source of documentation for **users** and **developers**
 
 | [[/rsc/help.png]] | [[/rsc/users.png]]        | [[/rsc/tools.png]]    | [[/rsc/database.png]]     | [[/rsc/users.png]]  |
 |-------------------|---------------------------|-----------------------|---------------------------|-----------------------|
-| [About](About)    | Users     | [Setup](Setup)    | Developers | Users      |
+| [About](About)    | Users                     | [Developpers / Setup](Setup) | Learning | Users      |
 
