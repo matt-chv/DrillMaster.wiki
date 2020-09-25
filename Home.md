@@ -6,14 +6,7 @@ This wiki is the main source of documentation for **users** and **developers**
 
 ## Quick navigation
 
-| About            | Community                 | 3Setup Guide          | Developers                | Users                 |
-|-------------------|---------------------------|-----------------------|---------------------------|-----------------------|
 | [[/rsc/help.png]] | [[/rsc/users.png]]        | [[/rsc/tools.png]]    | [[/rsc/database.png]]     | [[/rsc/users.png]]  |
-| [About](About)    | Community     | Setup    | Developers | Users      |
+|-------------------|---------------------------|-----------------------|---------------------------|-----------------------|
+| [About](About)    | Users     | [Setup](Setup)    | Developers | Users      |
 
-[[Abut|About]]
-
-
-## Credits for wiki
-
-Check out : https://github.com/snowplow/snowplow/wiki
