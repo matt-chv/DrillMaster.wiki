@@ -8,8 +8,8 @@ This wiki is the main source of documentation for **users** and **developers**
 
 | 1About            | Community                 | 3Setup Guide          | Developers                | Users                 |
 |-------------------|---------------------------|-----------------------|---------------------------|-----------------------|
-| [[/rsc/help.png]] | [[/rsc/users.png]]        | [[/rsc/tools.png]]    | [[/rsc/database.png]]     | [[/rsc/database.png]] |
-| [[Test|About]]    | [[Community|Community]    | [[3Setup|Setup]]      | [[Developers|Developers]] | [[Users|Users]]       |
+| [[/rsc/help.png]] | [[/rsc/users.png]]        | [[/rsc/tools.png]]    | [[/rsc/database.png]]     | [[/rsc/users.png]]  |
+| [[Test|About]]    | Community     | Setup    | Developers | Users      |
 
 
 ## Credits for wiki
