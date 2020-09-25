@@ -11,6 +11,8 @@ This wiki is the main source of documentation for **users** and **developers**
 | [[/rsc/help.png]] | [[/rsc/users.png]]        | [[/rsc/tools.png]]    | [[/rsc/database.png]]     | [[/rsc/users.png]]  |
 | [[Test|About]]    | Community     | Setup    | Developers | Users      |
 
+[[Abut|About]]
+
 
 ## Credits for wiki
 
