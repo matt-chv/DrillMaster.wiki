@@ -1,8 +1,8 @@
 Welcome to the `Drill Master` wiki!
 
-From now on `DM` is short hand for `Drill Master
+From now on `DM` is short hand for `Drill Master`
 
-This wiki is the main source of documentation for **developers**
+This wiki is the main source of documentation for **users** and **developers**
 
 ## Quick navigation
 
