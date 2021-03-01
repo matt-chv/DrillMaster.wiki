@@ -38,3 +38,14 @@ mult = 1060-kyu*150    (kyu <= 6)
 
 +20 divisions of 5 digits by 3 digits
 =20 * (3m + 3s) = 60m + 60s
+
+### 4th kyu = 950s + 200m
+
+10 sums of 15 numbers of 3 to 5 digits ( with up 30% negative numbers)
+= 10 * 15 * 5 = 750s
+
++20 multiplications of 4 digits times 3 digits
+= 20 * (12m + 12s)=140m + 140s
+
++20 divisions of 6 digits by 3 digits
+= 20 * (3m + 3s) = 60m + 60s
